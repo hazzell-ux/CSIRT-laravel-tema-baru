@@ -1,0 +1,35 @@
+[
+ {
+  "slug": "php2shell",
+  "kategori": "WEB SHELL • PHP2SHELL",
+  "severity": "kritis",
+  "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=640&q=75",
+  "icon": "fa-terminal",
+  "title": "Serangan PHP2Shell & Penyisipan Web Shell",
+  "summary": "Eksploitasi celah unggahan atau eksekusi PHP untuk menanamkan web shell dan menjalankan perintah jarak jauh pada server.",
+  "mitigasi": "Hapus file PHP/skrip mencurigakan di direktori upload/, nonaktifkan eksekusi PHP di folder unggahan, batasi fungsi exec/shell_exec/system, dan perketat validasi ekstensi serta isi file.",
+  "published_at": "2026-11-26"
+ },
+ {
+  "slug": "ddos",
+  "kategori": "DDoS & BRUTE FORCE",
+  "severity": "tinggi",
+  "image_url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=640&q=75",
+  "icon": "fa-network-wired",
+  "title": "Lonjakan Trafik Anomali & Percobaan Login Berulang",
+  "summary": "Banjir permintaan jaringan/HTTP dan percobaan brute-force pada port layanan atau halaman login berisiko mengganggu ketersediaan sistem.",
+  "mitigasi": "Aktifkan rate limiting, aturan WAF/firewall, blokir IP penyerang, batasi akses SSH/admin ke IP terpercaya, dan gunakan 2FA/MFA.",
+  "published_at": "2026-11-26"
+ },
+ {
+  "slug": "phishing",
+  "kategori": "PHISHING & DNS",
+  "severity": "tinggi",
+  "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=640&q=75",
+  "icon": "fa-fish-fins",
+  "title": "Phishing Kredensial, Email Palsu & Keamanan DNS",
+  "summary": "Tautan atau pesan tiruan mengincar kredensial akun, panel domain, atau perubahan record DNS yang tidak sah.",
+  "mitigasi": "Verifikasi URL resmi sebelum login, aktifkan 2FA, ganti kredensial bila terindikasi bocor, dan periksa catatan SPF, DKIM, serta DMARC.",
+  "published_at": "2026-11-26"
+ }
+]

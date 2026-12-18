@@ -1,0 +1,7 @@
+# Contoh Caddy untuk server (Debian + PHP-FPM). Sesuaikan domain, jalur, dan versi PHP.
+csirt.contoh.id {
+    root * /var/www/csirt/public
+    encode zstd gzip
+    php_fastcgi unix//run/php/php8.4-fpm.sock
+    file_server
+}

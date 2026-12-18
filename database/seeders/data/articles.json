@@ -1,0 +1,112 @@
+[
+ {
+  "kategori": "berita",
+  "image_url": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=700&q=75",
+  "icon": "fa-shield-halved",
+  "date_label": "21 Agustus 2026",
+  "title": "Pemprov Jawa Tengah dan BSSN perkuat kerja sama keamanan siber",
+  "summary": "Pemerintah Provinsi Jawa Tengah dan Badan Siber dan Sandi Negara (BSSN) memperkuat kolaborasi untuk meningkatkan keamanan siber di daerah.",
+  "source": "ANTARA",
+  "url": "https://www.antaranews.com/berita/5706029/jateng-bssn-perkuat-kolaborasi-tingkatkan-keamanan-siber"
+ },
+ {
+  "kategori": "berita",
+  "image_url": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=700&q=75",
+  "icon": "fa-chart-line",
+  "date_label": "3 Juni 2026",
+  "title": "BSSN catat sekitar 5,5 miliar serangan siber sepanjang 2025",
+  "summary": "Menurut data BSSN yang dikutip Metro TV, jumlahnya naik sekitar tujuh kali lipat dibanding rata-rata tahunan 2020-2024. Artikel ini juga mengajak masyarakat memverifikasi informasi sebelum membuka layanan digital.",
+  "source": "Metro TV",
+  "url": "https://www.metrotvnews.com/read/kewCj2le-ancaman-siber-merajalela-edukasi-keamanan-digital-terus-digenjot"
+ },
+ {
+  "kategori": "berita",
+  "image_url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=700&q=75",
+  "icon": "fa-server",
+  "date_label": "Tanpa tanggal tercantum",
+  "title": "BSSN: kolaborasi jadi kunci ketahanan siber nasional",
+  "summary": "Laporan Lanskap Keamanan Siber 2024 memetakan proyeksi ancaman 2025: malware pencuri data, ransomware, dan web defacement yang dibantu kecerdasan buatan. Sejak 2024, struktur CSIRT BSSN juga menjangkau pemerintah daerah.",
+  "source": "GovInsider",
+  "url": "https://govinsider.asia/indo-en/article/bssn-kolaborasi-adalah-kunci-ketahanan-siber-nasional"
+ },
+ {
+  "kategori": "edukasi",
+  "image_url": "https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=700&q=75",
+  "icon": "fa-fish-fins",
+  "date_label": "25 Juli 2026",
+  "title": "Mengenal bahaya phishing dan cara mengenali tautan penipuan",
+  "summary": "Mengacu pada edukasi BSSN, phishing memakai tautan palsu yang meniru lembaga resmi. Kunci amannya: jangan mudah membagikan data pribadi kepada pihak mana pun di ruang digital.",
+  "source": "RRI",
+  "url": "https://rri.co.id/singaraja/iptek/2596583/mengenal-bahaya-phishing-dan-cara-mengenali-tautan-penipuan-online"
+ },
+ {
+  "kategori": "edukasi",
+  "image_url": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=700&q=75",
+  "icon": "fa-mobile-screen-button",
+  "date_label": "Lebaran 2025",
+  "title": "BSSN bagikan kiat agar tidak terkecoh SMS phishing",
+  "summary": "Pastikan SMS benar-benar dari penyedia layanan resmi, lalu cermati tautannya. Pelaku bisa memakai https dan mengubah nama bank sedikit saja sehingga sulit terlihat.",
+  "source": "ANTARA Jabar",
+  "url": "https://jabar.antaranews.com/berita/591721/simak-bssn-berbagi-kiat-agar-masyarakat-tak-terkecoh-sms-phishing-lebaran-2025"
+ },
+ {
+  "kategori": "panduan",
+  "image_url": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=700&q=75",
+  "icon": "fa-code",
+  "date_label": "Terbaru: Oktober 2023",
+  "title": "#StopRansomware Guide",
+  "summary": "Panduan dua bagian: praktik pencegahan ransomware dan pemerasan data, ditambah daftar langkah respons saat serangan terjadi. Para penyusunnya tidak menyarankan membayar tebusan.",
+  "source": "CISA (Amerika Serikat)",
+  "url": "https://www.cisa.gov/stopransomware/ransomware-guide"
+ },
+ {
+  "kategori": "panduan",
+  "image_url": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=700&q=75",
+  "icon": "fa-network-wired",
+  "date_label": "April 2025",
+  "title": "NIST SP 800-61 Rev. 3: Panduan Respons Insiden",
+  "summary": "Revisi final April 2025 menggantikan edisi 2012. Respons insiden kini dilihat sebagai bagian dari manajemen risiko siber dan disusun mengikuti Cybersecurity Framework 2.0.",
+  "source": "NIST (Amerika Serikat)",
+  "url": "https://csrc.nist.gov/pubs/sp/800/61/r3/final"
+ },
+ {
+  "kategori": "panduan",
+  "image_url": "https://images.unsplash.com/photo-1510511459019-5dda7724fd87?auto=format&fit=crop&w=700&q=75",
+  "icon": "fa-bug-slash",
+  "date_label": "Edisi 2025",
+  "title": "OWASP Top 10:2025: risiko keamanan aplikasi web",
+  "summary": "Daftar sepuluh risiko paling kritis pada aplikasi web. Broken Access Control tetap di urutan pertama, sedangkan Security Misconfiguration naik ke urutan kedua.",
+  "source": "OWASP",
+  "url": "https://owasp.org/Top10/2025/0x00_2025-Introduction/"
+ },
+ {
+  "kategori": "regulasi",
+  "image_url": "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=75",
+  "icon": "fa-scale-balanced",
+  "date_label": "Ditetapkan 17 Oktober 2022",
+  "title": "UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi",
+  "summary": "Mengatur hak pemilik data, kewajiban pengendali dan prosesor data, transfer data, sanksi, hingga ketentuan pidana. Status di basis data BPK: berlaku.",
+  "source": "JDIH BPK",
+  "url": "https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022"
+ },
+ {
+  "kategori": "regulasi",
+  "image_url": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=700&q=75",
+  "icon": "fa-file-contract",
+  "date_label": "2024",
+  "title": "Peraturan BSSN Nomor 5 Tahun 2024: Rencana Aksi Nasional Keamanan Siber 2024-2028",
+  "summary": "Dokumen resmi yang memuat arah kebijakan dan rencana aksi nasional keamanan siber untuk periode 2024 sampai 2028.",
+  "source": "JDIH BPK",
+  "url": "https://peraturan.bpk.go.id/Download/370275/peraturan-bssn-no-5-tahun-2024.pdf"
+ },
+ {
+  "kategori": "regulasi",
+  "image_url": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=75",
+  "icon": "fa-file-lines",
+  "date_label": "Tahun laporan 2023",
+  "title": "Lanskap Keamanan Siber Indonesia 2023",
+  "summary": "Laporan tahunan BSSN tentang kondisi keamanan siber Indonesia sepanjang 2023 beserta prediksi ancaman 2024. Salinan PDF ini dihosting situs CSIRT Kemenpora.",
+  "source": "Id-SIRTII/CC BSSN",
+  "url": "https://csirt.kemenpora.go.id/wp-content/uploads/2025/02/keamanan.pdf"
+ }
+]

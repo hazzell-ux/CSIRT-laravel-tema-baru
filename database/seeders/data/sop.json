@@ -1,0 +1,66 @@
+[
+  {
+    "halaman": "hubungi",
+    "kode": "SOP-LAP-01",
+    "judul": "Alur Pelaporan Insiden Siber",
+    "deskripsi": "Tahapan pelaporan, kontak darurat & SLA awal.",
+    "file": "sop-alur-pelaporan-insiden.pdf",
+    "urutan": 1
+  },
+  {
+    "halaman": "hubungi",
+    "kode": "SOP-LAP-02",
+    "judul": "Klasifikasi TLP & Eskalasi",
+    "deskripsi": "Aturan TLP:RED/AMBER/GREEN & prioritas.",
+    "file": "sop-klasifikasi-tlp-eskalasi.pdf",
+    "urutan": 2
+  },
+  {
+    "halaman": "hubungi",
+    "kode": "SOP-LAP-03",
+    "judul": "Format Kronologi & Bukti Log",
+    "deskripsi": "Panduan penyiapan IOC, log & bukti awal.",
+    "file": "sop-format-bukti-kronologi.pdf",
+    "urutan": 3
+  },
+  {
+    "halaman": "hubungi",
+    "kode": "SOP-LAP-04",
+    "judul": "Koordinasi & Penutupan Tiket",
+    "deskripsi": "Sinkronisasi penanganan & evaluasi.",
+    "file": "sop-koordinasi-pemulihan-pasca-insiden.pdf",
+    "urutan": 4
+  },
+  {
+    "halaman": "edukasi",
+    "kode": "SOP-01",
+    "judul": "Triase & Eskalasi Insiden Siber",
+    "deskripsi": "Klasifikasi & alur pelaporan.",
+    "file": "sop-triase-insiden.pdf",
+    "urutan": 1
+  },
+  {
+    "halaman": "edukasi",
+    "kode": "SOP-02",
+    "judul": "Penanganan Malware & Ransomware",
+    "deskripsi": "Isolasi & pemulihan sistem.",
+    "file": "sop-mitigasi-malware-ransomware.pdf",
+    "urutan": 2
+  },
+  {
+    "halaman": "edukasi",
+    "kode": "SOP-03",
+    "judul": "Mitigasi DDoS, Web Shell & Intrusi Web",
+    "deskripsi": "Blokir & pembersihan server.",
+    "file": "sop-respons-ddos-webshell.pdf",
+    "urutan": 3
+  },
+  {
+    "halaman": "edukasi",
+    "kode": "SOP-04",
+    "judul": "Preservasi Log & Pelaporan Kebocoran Data",
+    "deskripsi": "Bukti & kepatuhan.",
+    "file": "sop-pelindungan-data-forensik.pdf",
+    "urutan": 4
+  }
+]

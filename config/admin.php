@@ -1,0 +1,92 @@
+<?php
+use App\Models\{Alert, Article, ForumThread, IncidentReport, SopDocument, TeamMember};
+
+return ['resources' => [
+    'laporan' => [
+        'title' => 'Laporan Insiden', 'model' => IncidentReport::class, 'order' => ['id', 'desc'],
+        'columns' => ['code' => 'ID', 'tanggal' => 'Tanggal', 'instansi' => 'Instansi', 'jenis' => 'Jenis', 'prioritas' => 'Prioritas', 'status' => 'Status'],
+        'search' => ['code', 'instansi', 'jenis', 'kronologi'],
+        'filters' => ['status' => 'Status', 'prioritas' => 'Prioritas', 'jenis' => 'Jenis insiden', 'instansi' => 'Instansi'],
+        'date' => 'tanggal',
+        'sort_raw' => ['status' => "CASE status WHEN 'pending' THEN 1 WHEN 'diproses' THEN 2 ELSE 3 END"],
+        'export' => ['code', 'tanggal', 'instansi', 'jenis', 'prioritas', 'status', 'tlp', 'kronologi'],
+        'fields' => [
+            'tanggal' => ['label' => 'Tanggal', 'type' => 'date', 'rules' => 'required|date'],
+            'instansi' => ['label' => 'Instansi pelapor', 'type' => 'text', 'rules' => 'required|string|max:255'],
+            'jenis' => ['label' => 'Jenis insiden', 'type' => 'text', 'rules' => 'required|string|max:150'],
+            'prioritas' => ['label' => 'Prioritas', 'type' => 'select', 'options' => ['P1', 'P2', 'P3', 'P4'], 'rules' => 'required|in:P1,P2,P3,P4'],
+            'status' => ['label' => 'Status', 'type' => 'select', 'options' => ['pending', 'diproses', 'selesai'], 'rules' => 'required|in:pending,diproses,selesai'],
+            'tlp' => ['label' => 'Klasifikasi TLP', 'type' => 'select', 'options' => ['', 'TLP:RED', 'TLP:AMBER', 'TLP:GREEN'], 'rules' => 'nullable|in:TLP:RED,TLP:AMBER,TLP:GREEN'],
+            'kronologi' => ['label' => 'Kronologi', 'type' => 'textarea', 'rules' => 'nullable|string|max:5000'],
+        ],
+    ],
+    'peringatan' => [
+        'title' => 'Peringatan Siber', 'model' => Alert::class, 'order' => ['id', 'desc'],
+        'columns' => ['title' => 'Judul', 'severity' => 'Tingkat', 'kategori' => 'Kategori', 'published_at' => 'Terbit'],
+        'search' => ['title', 'kategori', 'summary'], 'filters' => ['severity' => 'Tingkat'],
+        'fields' => [
+            'title' => ['label' => 'Judul', 'type' => 'text', 'rules' => 'required|string|max:300'],
+            'slug' => ['label' => 'Slug (tanpa spasi)', 'type' => 'text', 'rules' => 'required|alpha_dash|max:80'],
+            'kategori' => ['label' => 'Kategori / label', 'type' => 'text', 'rules' => 'required|string|max:120'],
+            'severity' => ['label' => 'Tingkat', 'type' => 'select', 'options' => ['kritis', 'tinggi', 'sedang'], 'rules' => 'required|in:kritis,tinggi,sedang'],
+            'summary' => ['label' => 'Ringkasan', 'type' => 'textarea', 'rules' => 'required|string|max:2000'],
+            'mitigasi' => ['label' => 'Mitigasi', 'type' => 'textarea', 'rules' => 'nullable|string|max:3000'],
+            'image_url' => ['label' => 'URL gambar', 'type' => 'text', 'rules' => 'nullable|url|max:600'],
+            'icon' => ['label' => 'Ikon Font Awesome (mis. fa-terminal)', 'type' => 'text', 'rules' => 'nullable|string|max:40'],
+            'published_at' => ['label' => 'Tanggal terbit', 'type' => 'date', 'rules' => 'nullable|date'],
+        ],
+    ],
+    'artikel' => [
+        'title' => 'Edukasi & Media', 'model' => Article::class, 'order' => ['sort_order', 'asc'],
+        'columns' => ['title' => 'Judul', 'kategori' => 'Kategori', 'source' => 'Sumber', 'date_label' => 'Tanggal'],
+        'search' => ['title', 'source', 'summary'], 'filters' => ['kategori' => 'Kategori'],
+        'fields' => [
+            'title' => ['label' => 'Judul', 'type' => 'text', 'rules' => 'required|string|max:300'],
+            'kategori' => ['label' => 'Kategori', 'type' => 'select', 'options' => ['berita', 'edukasi', 'panduan', 'regulasi'], 'rules' => 'required|in:berita,edukasi,panduan,regulasi'],
+            'summary' => ['label' => 'Ringkasan', 'type' => 'textarea', 'rules' => 'required|string|max:2000'],
+            'source' => ['label' => 'Sumber', 'type' => 'text', 'rules' => 'nullable|string|max:120'],
+            'url' => ['label' => 'URL sumber', 'type' => 'text', 'rules' => 'nullable|url|max:600'],
+            'image_url' => ['label' => 'URL gambar', 'type' => 'text', 'rules' => 'nullable|url|max:600'],
+            'icon' => ['label' => 'Ikon Font Awesome', 'type' => 'text', 'rules' => 'nullable|string|max:40'],
+            'date_label' => ['label' => 'Teks tanggal (mis. 21 Agustus 2026)', 'type' => 'text', 'rules' => 'nullable|string|max:60'],
+            'sort_order' => ['label' => 'Urutan (kecil = atas)', 'type' => 'number', 'rules' => 'required|integer|min:0'],
+        ],
+    ],
+    'forum' => [
+        'title' => 'Thread Forum', 'model' => ForumThread::class, 'order' => ['id', 'desc'],
+        'columns' => ['judul' => 'Judul', 'nama' => 'Nama', 'instansi' => 'Instansi', 'kategori' => 'Kategori', 'created_at' => 'Dikirim'],
+        'search' => ['judul', 'nama', 'instansi', 'isi'], 'filters' => ['kategori' => 'Kategori'],
+        'fields' => [
+            'judul' => ['label' => 'Judul', 'type' => 'text', 'rules' => 'required|string|max:300'],
+            'nama' => ['label' => 'Nama', 'type' => 'text', 'rules' => 'required|string|max:150'],
+            'instansi' => ['label' => 'Instansi', 'type' => 'text', 'rules' => 'required|string|max:200'],
+            'email' => ['label' => 'Email', 'type' => 'text', 'rules' => 'required|email|max:200'],
+            'kategori' => ['label' => 'Kategori', 'type' => 'text', 'rules' => 'required|string|max:120'],
+            'isi' => ['label' => 'Isi', 'type' => 'textarea', 'rules' => 'required|string|max:5000'],
+        ],
+    ],
+    'sop' => [
+        'title' => 'Dokumen SOP', 'model' => SopDocument::class, 'order' => ['halaman', 'asc'],
+        'columns' => ['kode' => 'Kode', 'judul' => 'Judul', 'halaman' => 'Halaman', 'file' => 'Berkas', 'urutan' => 'Urutan'],
+        'search' => ['kode', 'judul', 'deskripsi'], 'filters' => ['halaman' => 'Halaman'],
+        'fields' => [
+            'kode' => ['label' => 'Kode (mis. SOP-LAP-05)', 'type' => 'text', 'rules' => 'required|string|max:30'],
+            'judul' => ['label' => 'Judul', 'type' => 'text', 'rules' => 'required|string|max:200'],
+            'deskripsi' => ['label' => 'Deskripsi singkat', 'type' => 'text', 'rules' => 'nullable|string|max:300'],
+            'halaman' => ['label' => 'Tampil di halaman (hubungi = Hubungi Kami, edukasi = Edukasi & Media)', 'type' => 'select', 'options' => ['hubungi', 'edukasi'], 'rules' => 'required|in:hubungi,edukasi'],
+            'file' => ['label' => 'Berkas PDF (maks 10 MB). Kosongkan saat mengubah bila PDF tidak diganti.', 'type' => 'file', 'dir' => 'sop', 'rules' => 'file|mimes:pdf|max:10240'],
+            'urutan' => ['label' => 'Urutan tampil (kecil = lebih dulu)', 'type' => 'number', 'rules' => 'required|integer|min:0'],
+        ],
+    ],
+    'tim' => [
+        'title' => 'Tim (Profil)', 'model' => TeamMember::class, 'order' => ['urutan', 'asc'],
+        'columns' => ['foto' => 'Foto', 'nama' => 'Nama', 'jabatan' => 'Jabatan', 'urutan' => 'Urutan'],
+        'search' => ['nama', 'jabatan'],
+        'fields' => [
+            'nama' => ['label' => 'Nama lengkap', 'type' => 'text', 'rules' => 'required|string|max:150'],
+            'jabatan' => ['label' => 'Jabatan (opsional)', 'type' => 'text', 'rules' => 'nullable|string|max:150'],
+            'foto' => ['label' => 'Foto (JPG/PNG/WebP, maks 4 MB; disarankan persegi, latar putih, hitam-putih)', 'type' => 'image', 'dir' => 'team', 'rules' => 'nullable|image|mimes:jpg,jpeg,png,webp|max:4096'],
+            'urutan' => ['label' => 'Urutan tampil (kecil = lebih dulu)', 'type' => 'number', 'rules' => 'required|integer|min:0'],
+        ],
+    ],
+]];

@@ -1,0 +1,21 @@
+.pl{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;background:
+  radial-gradient(500px 340px at 85% 10%,rgba(249,115,22,.35),transparent 70%),
+  radial-gradient(520px 360px at 10% 100%,rgba(29,99,184,.35),transparent 70%),#061428;
+  transition:opacity .45s ease,visibility .45s}
+.pl.out{opacity:0;visibility:hidden}
+.pl-box{display:flex;flex-direction:column;align-items:center;gap:22px;position:relative}
+.pl-ring{position:relative;width:190px;height:190px;display:grid;place-items:center}
+.pl-ring span{position:absolute;inset:0;border-radius:50%;border:3px solid transparent;animation:pl-spin 1.6s linear infinite}
+.pl-ring span:nth-child(1){border-top-color:#F97316;border-right-color:rgba(249,115,22,.35)}
+.pl-ring span:nth-child(2){inset:12px;border-bottom-color:#3B82F6;border-left-color:rgba(59,130,246,.35);animation-duration:2.4s;animation-direction:reverse}
+.pl-logo{width:128px;height:128px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 6px rgba(255,255,255,.08),0 0 40px rgba(249,115,22,.35);animation:pl-pulse 1.8s ease-in-out infinite}
+.pl-logo img{width:92px;height:auto;display:block}
+.pl-text{color:#CBD5E1;font:600 13px/1 Inter,system-ui,sans-serif;letter-spacing:.28em;text-transform:uppercase}
+.pl-text i{font-style:normal;animation:pl-dot 1.2s infinite}.pl-text i:nth-child(2){animation-delay:.2s}.pl-text i:nth-child(3){animation-delay:.4s}.pl-text i:nth-child(4){animation-delay:.6s}
+.pl-bar{width:170px;height:3px;border-radius:3px;background:rgba(255,255,255,.12);overflow:hidden}
+.pl-bar b{display:block;height:100%;width:40%;border-radius:3px;background:linear-gradient(90deg,#F97316,#3B82F6);animation:pl-slide 1.3s ease-in-out infinite}
+@keyframes pl-spin{to{transform:rotate(360deg)}}
+@keyframes pl-pulse{50%{transform:scale(1.05)}}
+@keyframes pl-dot{0%,60%,100%{opacity:.2}30%{opacity:1}}
+@keyframes pl-slide{from{transform:translateX(-110%)}to{transform:translateX(290%)}}
+@media (prefers-reduced-motion:reduce){.pl-ring span,.pl-logo,.pl-bar b{animation-duration:4s}}
